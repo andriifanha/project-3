@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fated App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="screen active" id="screen1">
+
+    <div class="illustration">
+       
+        <svg width="180" height="180" viewBox="0 0 200 200">
+            <rect width="200" height="200" rx="20" fill="#FF4D4D"/>
+            <circle cx="100" cy="80" r="40" fill="white"/>
+            <rect x="40" y="140" width="120" height="20" rx="10" fill="white"/>
+        </svg>
+    </div>
+
+    <h2>MEET NEW PEOPLE</h2>
+    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer laoreet felis sit amet.</p>
+
+    <div class="bottom-nav">
+        <button onclick="nextScreen(4)" class="skip">SKIP</button>
+        <div class="dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+        <button onclick="nextScreen(2)" class="next">NEXT</button>
+    </div>
+</div>
+
+
+<div class="screen" id="screen2">
+
+    <div class="illustration">
+       
+        <svg width="180" height="180" viewBox="0 0 200 200">
+            <rect width="200" height="200" rx="20" fill="#FF4D4D"/>
+            <circle cx="100" cy="80" r="40" fill="white"/>
+            <rect x="40" y="140" width="120" height="20" rx="10" fill="white"/>
+        </svg>
+    </div>
+
+    <h2>CHAT WITH EASE</h2>
+    <p>Mauris aliquet ultricies sapien et massa. Pellentesque feugiat elementum augue.</p>
+
+    <div class="bottom-nav">
+        <button onclick="nextScreen(4)" class="skip">SKIP</button>
+        <div class="dots">
+            <span class="dot"></span>
+            <span class="dot active"></span>
+            <span class="dot"></span>
+        </div>
+        <button onclick="nextScreen(3)" class="next">NEXT</button>
+    </div>
+</div>
+
+
+<div class="screen" id="screen3">
+
+    <div class="illustration">
+       
+        <svg width="180" height="180" viewBox="0 0 200 200">
+            <rect width="200" height="200" rx="20" fill="#FF4D4D"/>
+            <circle cx="100" cy="80" r="40" fill="white"/>
+            <rect x="40" y="140" width="120" height="20" rx="10" fill="white"/>
+        </svg>
+    </div>
+
+    <h2>FIND YOUR MATCH</h2>
+    <p>Nam vitae commodo nulla. Aenean a orci ac lorem semper congue commodo.</p>
+
+    <div class="bottom-nav">
+        <button onclick="nextScreen(4)" class="skip">SKIP</button>
+        <div class="dots">
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot active"></span>
+        </div>
+        <button onclick="nextScreen(4)" class="next">NEXT</button>
+    </div>
+</div>
+
+
+
+<div class="screen" id="screen4">
+
+    <div class="logo">
+        <svg width="90" height="90" viewBox="0 0 200 200">
+            <circle cx="100" cy="100" r="90" fill="white"/>
+            <path d="M70 80 Q100 120 130 80" stroke="#FF4D4D" stroke-width="12" fill="none" stroke-linecap="round"/>
+        </svg>
+        <h1>FATED</h1>
+    </div>
+
+    <div class="switcher">
+        <button class="tab active">LOGIN</button>
+        <button onclick="nextScreen(5)" class="tab">REGISTER</button>
+    </div>
+
+    <input type="text" placeholder="user name">
+    <input type="password" placeholder="password">
+
+    <a href="#" class="forgot">FORGOT PASSWORD?</a>
+
+    <button class="submit">LOGIN</button>
+
+    <a onclick="nextScreen(5)" class="link">DON'T HAVE AN ACCOUNT? REGISTER</a>
+</div>
+
+
+
+<div class="screen" id="screen5">
+
+    <div class="logo">
+        <svg width="90" height="90" viewBox="0 0 200 200">
+            <circle cx="100" cy="100" r="90" fill="white"/>
+            <path d="M70 80 Q100 120 130 80" stroke="#FF4D4D" stroke-width="12" fill="none" stroke-linecap="round"/>
+        </svg>
+        <h1>FATED</h1>
+    </div>
+
+    <div class="switcher">
+        <button onclick="nextScreen(4)" class="tab">LOGIN</button>
+        <button class="tab active">REGISTER</button>
+    </div>
+
+    <input type="text" placeholder="user name">
+    <input type="password" placeholder="password">
+    <input type="email" placeholder="email">
+
+    <button class="submit">REGISTER</button>
+
+    <a onclick="nextScreen(4)" class="link">ALREADY HAVE AN ACCOUNT? LOGIN</a>
+</div>
+
+
+<script>
+function nextScreen(n) {
+    document.querySelectorAll(".screen")
+        .forEach(s => s.classList.remove("active"));
+    document.getElementById("screen" + n).classList.add("active");
+}
+</script>
+
+</body>
+</html>
+
